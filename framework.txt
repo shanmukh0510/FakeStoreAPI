@@ -1,0 +1,30 @@
+api_automation/
+│
+├── config/
+│   ├── __init__.py
+│   └── config.py
+│
+├── utils/
+│   ├── __init__.py
+│   ├── api_client.py
+│   ├── headers.py
+│   ├── auth.py
+│   └── logger.py
+│
+├── schemas/
+│   └── user_schema.json
+│
+├── test_data/
+│   ├── create_user.json
+│   └── update_user.json
+│
+├── tests/
+│   ├── __init__.py
+│   ├── test_get_user.py
+│   ├── test_create_user.py
+│   └── test_update_user.py
+│
+├── conftest.py
+├── pytest.ini
+├── requirements.txt
+└── README.md

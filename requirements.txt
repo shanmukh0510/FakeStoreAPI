@@ -1,0 +1,24 @@
+# Core HTTP & Test Framework
+requests
+pytest
+
+# Environment configuration
+python-dotenv
+
+# Reporting
+pytest-html
+allure-pytest
+
+# Test execution & control
+pytest-xdist
+pytest-order
+pytest-rerunfailures
+
+# Data validation
+jsonschema
+pydantic
+
+# Logging & utilities
+loguru
+
+allure-python-commons
